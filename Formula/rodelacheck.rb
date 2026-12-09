@@ -1,28 +1,28 @@
-# Template: packaging/homebrew/render.sh fills 0.1.0 and the SHA256 placeholders.
+# Template: packaging/homebrew/render.sh fills 0.1.1 and the SHA256 placeholders.
 # The committed .rb is a 0.1.0 sample; the release workflow renders the real formula.
 class Rodelacheck < Formula
   desc "Post-quantum readiness scanner for Git repositories and Linux supply chains"
   homepage "https://github.com/rodela-ai/rodelacheck"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/rodela-ai/rodelacheck/releases/download/v0.1.0/rodelacheck_0.1.0_darwin_arm64.tar.gz"
-      sha256 "7788367d70ab3cf4feee582c29d0e33c0b70a5c95016b24cba1e356800adae72"
+      url "https://github.com/rodela-ai/rodelacheck/releases/download/v0.1.1/rodelacheck_0.1.1_darwin_arm64.tar.gz"
+      sha256 "e2764465540c5b4f8e8a8932338350b7564a49f49e6dbdc5770e28a7913b903d"
     else
-      url "https://github.com/rodela-ai/rodelacheck/releases/download/v0.1.0/rodelacheck_0.1.0_darwin_amd64.tar.gz"
-      sha256 "90d7f0b0df3cccd0b2b07e6355137b6fbeeb6df643b354755988731f3991684a"
+      url "https://github.com/rodela-ai/rodelacheck/releases/download/v0.1.1/rodelacheck_0.1.1_darwin_amd64.tar.gz"
+      sha256 "64cf78ad9368b18052e4d9f22f361529aed3d18c3532306b4a6c4cbafc7a9c23"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/rodela-ai/rodelacheck/releases/download/v0.1.0/rodelacheck_0.1.0_linux_arm64.tar.gz"
-      sha256 "9152e8b5e87dc886328bb5ca03b40984c09fe17938a3a349266da2ce54e77f6b"
+      url "https://github.com/rodela-ai/rodelacheck/releases/download/v0.1.1/rodelacheck_0.1.1_linux_arm64.tar.gz"
+      sha256 "1442df1d2b8e535f145ceaee7cd50255ffaae7d5383f3e0fc18ebb3be28b3e62"
     else
-      url "https://github.com/rodela-ai/rodelacheck/releases/download/v0.1.0/rodelacheck_0.1.0_linux_amd64.tar.gz"
-      sha256 "14cd18e16f46d985ac770ed60c102952d2fe2af325858aab176b7a89fdac03d1"
+      url "https://github.com/rodela-ai/rodelacheck/releases/download/v0.1.1/rodelacheck_0.1.1_linux_amd64.tar.gz"
+      sha256 "c7043977d172457d24363646d15b3085789042145d240c86fc24e37c97c8f4e3"
     end
   end
 
