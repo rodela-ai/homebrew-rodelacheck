@@ -1,28 +1,28 @@
-# Template: packaging/homebrew/render.sh fills 0.2.0 and the SHA256 placeholders.
+# Template: packaging/homebrew/render.sh fills 0.3.0 and the SHA256 placeholders.
 # The tap repository holds the rendered formula; this template is the source.
 class Rodelacheck < Formula
   desc "Algorithm-centric post-quantum readiness scanner for source, configuration and Git repositories"
   homepage "https://github.com/rodela-ai/rodelacheck"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/rodela-ai/rodelacheck/releases/download/v0.2.0/rodelacheck_0.2.0_darwin_arm64.tar.gz"
-      sha256 "7c7b3e133235cadd035f5548af95ea71154bd248cfbc21edaf83bc2d1f256a8a"
+      url "https://github.com/rodela-ai/rodelacheck/releases/download/v0.3.0/rodelacheck_0.3.0_darwin_arm64.tar.gz"
+      sha256 "9f3b5b6805c6b4f6938903407c5a91d9deb658778feb2f96b1becf91322c010b"
     else
-      url "https://github.com/rodela-ai/rodelacheck/releases/download/v0.2.0/rodelacheck_0.2.0_darwin_amd64.tar.gz"
-      sha256 "f8906b682359ceae668ecaf72987886352a47d98986e322488664556f03f1621"
+      url "https://github.com/rodela-ai/rodelacheck/releases/download/v0.3.0/rodelacheck_0.3.0_darwin_amd64.tar.gz"
+      sha256 "cec618d68bdb285d8c37884b25881b99d3387ca6145b59e149dbd5428391cf3a"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/rodela-ai/rodelacheck/releases/download/v0.2.0/rodelacheck_0.2.0_linux_arm64.tar.gz"
-      sha256 "9d941a26828310a75c50929c8b6994c0c9106b772331f78e9178e40e8e27b9b9"
+      url "https://github.com/rodela-ai/rodelacheck/releases/download/v0.3.0/rodelacheck_0.3.0_linux_arm64.tar.gz"
+      sha256 "9347b2a96506b566d4daf76e018bf94d78de77f9bda809a367bc3065a0513da4"
     else
-      url "https://github.com/rodela-ai/rodelacheck/releases/download/v0.2.0/rodelacheck_0.2.0_linux_amd64.tar.gz"
-      sha256 "577d2b2e9e2cb3530f25e8b295e450f9b57097832fdae049ddc1ef462cf57380"
+      url "https://github.com/rodela-ai/rodelacheck/releases/download/v0.3.0/rodelacheck_0.3.0_linux_amd64.tar.gz"
+      sha256 "973095ef295272c0ec619da989645c855651b03e9ebc5423dfad7d542a46010e"
     end
   end
 
@@ -35,6 +35,7 @@ class Rodelacheck < Formula
 
   def install
     bin.install "rodelacheck"
+    doc.install "THIRD_PARTY_NOTICES.md"
   end
 
   test do
